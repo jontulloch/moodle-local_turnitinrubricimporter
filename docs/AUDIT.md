@@ -120,3 +120,10 @@ Following demo-site feedback on beta.2, the user requested restoration of the or
 ## Beta.4 icon scaling correction — 9 November 2026
 
 Demo-site evidence confirmed that the beta.3 card is placed with the native actions, but its import icon is smaller. Moodle's `pix_icon` automatically assigns `iconsize-big` to the built-in `b/` icons; `i/import` does not receive it. The native theme applies its large icon dimensions and font size through that class. Beta.4 (`2026110903`) therefore renders the import icon through the core icon API with `iconsize-big` explicitly set and retains the same link/text markup as `management_action_icon`. The class is present in the server-rendered HTML for both font and image icon systems, including the fallback without JavaScript. No new CSS, JavaScript, permissions, parsing or persistence changes are introduced. The exact appearance in RemUI still needs demo-site confirmation; the PR records the observed automated checks.
+
+
+## Stable release preparation — 4 December 2026
+
+On 4 December 2026, the maintainer reported several months of successful production use at the University of East London, with no known functional issues. The exact deployed build and individual acceptance-test outcomes have not been independently verified. The Moodle 5.2 CI workflow for RC pull request #6 passed; this metadata-only stable promotion requires its own CI checks.
+
+The earlier audit findings and limitations remain historical evidence. No new security audit or accessibility certification is claimed. The stable promotion changes release metadata and documentation only.
