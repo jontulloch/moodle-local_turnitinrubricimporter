@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.0 — 4 December 2026
+
+- Prepare stable release metadata following maintainer-reported successful production use. No functional changes from 1.4.0-rc.1. See testing documentation for evidence and remaining verification.
+
 ## 1.4.0-rc.1 — 4 December 2026
 
 - Promote the existing beta.4 functionality to release candidate metadata for final verification. No functional changes; staging acceptance and release checks remain required.
