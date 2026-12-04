@@ -15,7 +15,7 @@
 // along with Moodle.  If not, see <https://www.gnu.org/licenses/>.
 
 /**
- * Release metadata for the Moodle 5.2 candidate.
+ * Release metadata for the Moodle 5.2 release.
  *
  * @package local_turnitinrubricimporter
  * @copyright 2025 Richard Rangel
@@ -26,9 +26,9 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'local_turnitinrubricimporter';
-$plugin->version = 2026120400;
+$plugin->version = 2026120401;
 $plugin->requires = 2026042000;
 $plugin->supported = [502, 502];
-$plugin->maturity = MATURITY_RC;
-$plugin->release = '1.4.0-rc.1';
+$plugin->maturity = MATURITY_STABLE;
+$plugin->release = '1.4.0';
 $plugin->dependencies = ['mod_assign' => ANY_VERSION, 'gradingform_rubric' => ANY_VERSION];
