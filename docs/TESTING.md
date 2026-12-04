@@ -1,5 +1,11 @@
 # Testing, deployment and release checks
 
+## Production experience and release evidence
+
+On 4 December 2026, the maintainer reported several months of successful production use at the University of East London, with no known functional issues. The exact deployed build and individual acceptance-test outcomes have not been independently verified. The Moodle 5.2 CI workflow for RC pull request #6 passed; this metadata-only stable promotion requires its own CI checks.
+
+The acceptance table below remains a record of checks not individually confirmed. Stable publication requires maintainer acceptance of the exact functionality being released and completion or explicit disposition of outstanding checks.
+
 ## Automated checks
 
 The GitHub workflow runs the PHP 8.3 / 8.4 × MariaDB 10.11 / PostgreSQL 16 matrix against `MOODLE_502_STABLE`, with read-only repository permissions, pinned action commits, no deployment step and no production credentials.
@@ -33,13 +39,13 @@ Fixtures in `tests/fixtures` are synthetic. Parser tests cover all four RBC type
 | Privacy export/deletion | Test staff export, user draft cleanup, grading retention and log retention through the site's approved Privacy API workflow | Pending |
 | Failure/recovery | Invalid files leave no area/method/definition changes; restore an assessment backup on staging to rehearse rollback | Pending |
 
-No Behat browser run or WCAG 2.2 AA conformance assessment is claimed by the initial automated suite. The native form and hook tests do not replace these staging checks. Confirm the beta.4 import card and its icon match the other management cards. Check that the card joins their row with JavaScript, remains usable without JavaScript or a target row, wraps on small screens and preserves keyboard focus. Check icon sizing with the theme's font icons and standard image fallback. The plugin does not grade submissions; there is no student-facing feedback renderer to certify.
+No Behat browser run or WCAG 2.2 AA conformance assessment is claimed by the initial automated suite. The native form and hook tests do not replace these staging checks. Confirm the import card and its icon match the other management cards. Check that the card joins their row with JavaScript, remains usable without JavaScript or a target row, wraps on small screens and preserves keyboard focus. Check icon sizing with the theme's font icons and standard image fallback. The plugin does not grade submissions; there is no student-facing feedback renderer to certify.
 
 ## Deployment and rollback
 
 1. Approve role permissions, rubric conversions and institutional data-protection screening.
 2. Back up code, database and Moodle data; rehearse on staging.
-3. Replace the old directory with the complete candidate, preserving the component/path. Run the Moodle upgrade and verify the expected release and capability context.
+3. Replace the old directory with the complete release package, preserving the component/path. Run the Moodle upgrade and verify the expected release and capability context.
 4. Complete the table above with anonymised real exports before enabling import in production. Avoid concurrent editing of the same grading area through Moodle's native rubric editor during an import; the plugin lock coordinates importer requests only.
 5. If rollback is required, restore a coherent code/database/data backup. Moodle does not support downgrading a plugin version in place. Removing the local plugin alone does not remove shared rubrics created through core grading.
 
