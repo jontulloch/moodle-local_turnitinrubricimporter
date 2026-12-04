@@ -1,6 +1,6 @@
 # Moodle Marketplace submission draft
 
-**State:** prepared text for review. No Marketplace submission or approval has been performed. This candidate remains beta pending staging acceptance and an approved release.
+**State:** prepared text for review. No Marketplace submission or approval has been performed. This candidate is a release candidate pending staging acceptance and an approved release.
 
 The old Plugins Directory checklist is explicitly marked legacy by Moodle. Its link to current Marketplace guidelines returned a Confluence shell without readable requirements during this audit; check the current form/guidelines in the actual submission session before sending. Do not treat this draft as confirmation of those requirements.
 
@@ -12,9 +12,9 @@ The old Plugins Directory checklist is explicitly marked legacy by Moodle. Its l
 | Frankenstyle component | `local_turnitinrubricimporter` |
 | Plugin type | Local plugin |
 | Supported Moodle version | 5.2 only for this candidate; do not add other versions without test evidence |
-| Release | 1.4.0-beta.4 |
-| Version build | 2026110903 |
-| Maturity | Beta |
+| Release | 1.4.0-rc.1 |
+| Version build | 2026120400 |
+| Maturity | Release candidate |
 | Licence | GNU GPL v3 or later |
 | Source | https://github.com/jontulloch/moodle-local_turnitinrubricimporter |
 | Issues | https://github.com/jontulloch/moodle-local_turnitinrubricimporter/issues |
