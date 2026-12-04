@@ -2,7 +2,7 @@
 
 Import exported Turnitin RBC rubrics or a four-column CSV into the advanced grading rubric of a Moodle Assignment. Conversion runs entirely inside Moodle: there is no Turnitin API connection, external service, API key or additional runtime library.
 
-**Candidate release:** 1.4.0-beta.4 (`2026110903`). Target: Moodle 5.2, PHP 8.3 or 8.4. Earlier Moodle versions and Moodle 5.3 are not claimed by this candidate. Keep this beta on staging until the release checks in [docs/TESTING.md](docs/TESTING.md) are complete.
+**Candidate release:** 1.4.0-rc.1 (`2026120400`). Target: Moodle 5.2, PHP 8.3 or 8.4. Earlier Moodle versions and Moodle 5.3 are not claimed by this candidate. Keep this release candidate on staging until the release checks in [docs/TESTING.md](docs/TESTING.md) are complete.
 
 ## Features
 
